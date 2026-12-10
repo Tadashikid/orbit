@@ -760,5 +760,6 @@ if __name__ == "__main__":
     here = str(Path(__file__).resolve().parent)
     # One secret for this run: the reloaded workers inherit it, so editing code doesn't sign you out; a restart does.
     os.environ["ORBIT_BOOT"] = secrets.token_hex(16)
-    # reload=True: editing any backend file restarts the API, so a stale backend can't serve old code
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True, app_dir=here, reload_dirs=[here])
+    on_render = bool(os.getenv("RENDER"))  # Render sets this automatically
+    uvicorn.run("main:app", host="0.0.0.0", port=int(os.getenv("PORT", 8000)),
+                reload=not on_render, app_dir=here, reload_dirs=[here])
