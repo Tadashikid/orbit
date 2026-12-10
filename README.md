@@ -6,8 +6,8 @@ Ask *"Can I afford a Goa trip next weekend?"* or *"Book it"*, by typing or by vo
 calendar, email deadlines and bank statement, decides with a deterministic money engine, holds the flights and hotel
 for you, and books only when you tap **Approve**. Every answer comes with a receipt of what was read and from where.
 
-- **Agent:** Gemini plans the steps; every tool call goes through **Guardian** (allow-list, approvals, leak guard,
-  call budgets, audit log). The AI never does money maths and can never confirm or pay.
+- **Agent:** Gemini plans the steps, every tool call goes through **Guardian** (allow-list, approvals, leak guard,
+  call budgets, audit log, mask data). The AI never does money maths and can never confirm or pay.
 - **Sources over MCP:** calendar, Gmail, finance, travel, price and booking servers you switch On/Off per account.
 - **Bookings:** Duffel test-mode flights (real API, test balance), sandbox hotels, shopping with a link to the store.
   Approving one sends a confirmation (calendar invitation for flights and stays) via a Google Apps Script.
