@@ -343,3 +343,10 @@ select,
 .why summary {
   font-size: 14px;
 }
+
+/* Phone fixes */
+@media (max-width: 767px) {
+  html, body { overflow-x: clip; }
+  .calm-header .header-budget span { display: none; }
+  .calm-header-actions { gap: 4px; }
+}
