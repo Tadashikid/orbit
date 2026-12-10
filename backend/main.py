@@ -555,6 +555,7 @@ async def _agent_events(goal, history, session=None, owner=None):
                     yield card
         except Exception as e:
             error = str(e)[:120]
+            print(f"MODEL FAILED: {e}", flush=True)
             if not started:
                 yield {"type": "step", "text": f"Model unavailable ({error}): checking it as one plan."}
     if started:
