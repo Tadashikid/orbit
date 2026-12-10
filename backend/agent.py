@@ -17,7 +17,7 @@ from google.genai import types
 
 TURNS = 4  # tool-calling rounds before we stop asking
 MAX_STEPS = 6  # agent loop rounds per goal
-CALL_TIMEOUT_S = 8  # per model call: an overloaded model falls through to the next one instead of stalling the demo
+CALL_TIMEOUT_S = 25  # per model call: an overloaded model falls through to the next one instead of stalling the demo
 
 SYSTEM = """You are the planning step of Orbit, a personal decision assistant.
 Read the user's QUESTION and the FACTS, then call the tools whose data is needed to decide.
